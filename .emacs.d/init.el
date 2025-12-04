@@ -11,3 +11,6 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(default ((t (:family "DejaVu Sans Mono" :foundry "PfEd" :slant normal :weight regular :height 279 :width normal)))))
+
+(setq inhibit-startup-screen t
+      initial-scratch-message ";; Hello Emacs")
